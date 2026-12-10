@@ -119,6 +119,57 @@ li {
   text-decoration: none;
 }
 
+.menu__backdrop {
+  position: absolute;
+  background-color: #242424;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+}
+
+.menu__links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu__link {
+  position: relative;
+  font-size: 40px;
+  color: white;
+}
+
+.menu__link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: currentColor;
+  transform: translateX(-50%);
+  transition: width 300ms ease;
+}
+
+.menu__link:hover {
+  text-decoration: none;
+}
+
+.menu__list {
+ padding: 32px 0;
+}
+
+.btn__menu--close {
+  position: absolute;
+  right: 20px;
+  top:10px;
+  padding: 8px;
+  color: white;
+}
+
 #landing {
   background-color: rgba(115, 66, 214, 0.1);
 }
