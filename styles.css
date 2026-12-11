@@ -94,6 +94,7 @@ li {
 .nav__link--primary {
   border: 2px solid #7342d6;
   border-radius: 4px;
+  padding:8px 16px;
 }
 
 .nav__link:not(.nav__link--primary)::after {
